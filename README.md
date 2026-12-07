@@ -1,281 +1,122 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,24&height=220&section=header&text=El%20Mehdi%20El%20Kasmi&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Machine%20Learning%20%7C%20AI%20Research%20%7C%20Data%20Science&descAlignY=55&descSize=18" width="100%"/>
-
-<a href="https://github.com/MentaNew">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=AI+%2F+Machine+Learning+Engineer;AI+Researcher;Data+Scientist;Open+Source+Contributor;Building+Intelligent+Systems" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Mines%20Paris%20--%20PSL-Applied%20Mathematics%20%26%20AI-7C3AED?style=flat-square&logo=googlescholar&logoColor=white" />
-<img src="https://img.shields.io/badge/HEC%20Paris-Master%20in%20Management-6D28D9?style=flat-square&logo=googlescholar&logoColor=white" />
-<img src="https://img.shields.io/badge/Location-Paris%2C%20France-4F46E5?style=flat-square&logo=googlemaps&logoColor=white" />
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/el-mehdi-el-kasmi-70840b291/">
-  <img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:elmehdi.elkass@gmail.com">
-  <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/MentaNew">
-  <img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=MentaNew&style=flat-square&color=8B5CF6&label=Profile+Views" />
-<img src="https://img.shields.io/github/followers/MentaNew?style=flat-square&color=7C3AED&labelColor=1a1b27&label=Followers&logo=github" />
-
-</div>
-
-<br/>
-
----
-
-## 🧑‍💻 About Me
-
-```python
-elmehdi = {
-    "background": "Applied Mathematics & AI @ Mines Paris – PSL × HEC Paris",
-    "focus": ["Machine Learning", "AI Research", "Data Science"],
-    "philosophy": "Understand the math. Build the system. Measure the result.",
-}
-```
-
-Machine learning and deep learning enthusiast pursuing an engineering degree in **Applied Mathematics & AI** at **Mines Paris – PSL**, alongside a Master in Management at **HEC Paris**. My work sits at the intersection of research and application — from benchmarking LLMs on time series tasks to building end-to-end forecasting and anomaly detection systems.
-
-- 🔬 **AI research** — LLMs for time series analysis, unsupervised anomaly detection, Extreme Value Theory
-- 🧠 **Deep learning** — CNNs, LSTMs, latent representation learning, generative models
-- 📊 **Applied data science** — demand forecasting, A/B experimentation, model validation
-- ⚙️ **End-to-end ML** — from experimentation (Optuna, MLflow) to real-time deployment (FastAPI)
-
-**Open To:** `ML Engineering` · `AI Research` · `Data Science` · `Research Collaborations`
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages & Core
-
-<img src="https://skillicons.dev/icons?i=python,mysql,latex&theme=dark" />
-
-### Machine Learning & Deep Learning
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,anaconda&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/LightGBM-8B5CF6?style=flat-square&logo=lightning&logoColor=white" />
-<img src="https://img.shields.io/badge/Optuna-7C3AED?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-6D28D9?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-5B21B6?style=flat-square&logo=numpy&logoColor=white" />
-
-### MLOps & Deployment
-
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/MLflow-8B5CF6?style=flat-square&logo=mlflow&logoColor=white" />
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=vscode,linux&theme=dark" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/Power%20BI-6D28D9?style=flat-square&logo=databricks&logoColor=white" />
-<img src="https://img.shields.io/badge/Excel-5B21B6?style=flat-square&logo=googlesheets&logoColor=white" />
-
-</div>
-
----
-
-## 🤖 AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|:-------|:-----------:|:--------|
-| **Deep Learning** | ⭐⭐⭐⭐ | CNNs, LSTMs, encoder fine-tuning, latent representations — PyTorch |
-| **Time Series Analysis** | ⭐⭐⭐⭐ | Forecasting, anomaly detection, motif discovery, segmentation, LLM benchmarking |
-| **Machine Learning** | ⭐⭐⭐⭐ | Gradient boosting (LightGBM), hyperparameter tuning (Optuna), model evaluation |
-| **Computer Vision** | ⭐⭐⭐ | Image anomaly detection, image captioning, representation learning |
-| **Statistics** | ⭐⭐⭐ | Extreme Value Theory, A/B experimentation, statistical modelling |
-| **MLOps** | ⭐⭐⭐ | Experiment tracking (MLflow), real-time API deployment (FastAPI) |
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<details>
-<summary><b>🖼️ Image Captioning — CNN–LSTM Encoder-Decoder</b></summary>
-<br/>
-
-End-to-end image captioning model built and trained on the Flickr dataset with a full PyTorch pipeline.
-
-| Attribute | Details |
-|:----------|:--------|
-| **Stack** | Python, PyTorch, CNN encoder + LSTM decoder |
-| **Focus** | Aligning visual and textual feature spaces |
-| **Highlights** | Fine-tuned the encoder to align image and text features; complete training/inference pipeline |
-| **Repository** | [github.com/MentaNew](https://github.com/MentaNew?tab=repositories) |
-
-Implements the classic encoder-decoder architecture for vision-language tasks: a convolutional encoder extracts image features that condition an LSTM decoder generating captions token by token, with the encoder fine-tuned end-to-end for better cross-modal alignment.
-
-</details>
-
-<details>
-<summary><b>🕵️ Fraud Detection System — End-to-End MLOps</b></summary>
-<br/>
-
-Production-style fraud detection system covering the full ML lifecycle, from tuned gradient-boosting models to a real-time serving API.
-
-| Attribute | Details |
-|:----------|:--------|
-| **Stack** | Python, LightGBM, Optuna, MLflow, FastAPI |
-| **Focus** | Reliable fraud classification with a reproducible experimentation workflow |
-| **Highlights** | Optuna hyperparameter search tracked in MLflow; real-time inference API with FastAPI |
-| **Repository** | [github.com/MentaNew](https://github.com/MentaNew?tab=repositories) |
-
-Built as a complete MLOps exercise: systematic hyperparameter optimization with Optuna, experiment tracking and model registry with MLflow, and deployment of the best model behind a real-time FastAPI endpoint.
-
-</details>
-
----
-
-## 💼 Experience
-
-### AI Researcher · **Inria**
-**May 2026 — Present** · Paris, France
-
-Research on large language models applied to time series analysis.
-
-- Benchmarking LLM performance on time series tasks against established baselines, evaluating reliability on sequential financial-style data
-- Implementing state-of-the-art methods for anomaly detection, motif discovery, and segmentation
-
-`Python` `LLMs` `Time Series` `PyTorch` `Benchmarking`
-
-<br/>
-
-### AI Researcher · **Centre Statistique et Images (STIM) — Mines Paris**
-**Mar 2026 — May 2026** · Paris, France
-
-Research on unsupervised anomaly detection in images.
-
-- Developed unsupervised image anomaly detection models using deep learning latent representations trained on normal data
-- Applied Extreme Value Theory to improve detection thresholds and robustness
-
-`Deep Learning` `Computer Vision` `Anomaly Detection` `Extreme Value Theory`
-
-<br/>
-
-### Data Scientist · **ChargeViz — EV & Energy Startup**
-**Mar 2026 — May 2026** · Paris, France
-
-Applied data science for energy demand forecasting.
-
-- Built an end-to-end demand forecasting model achieving 80%+ long-term prediction accuracy, on par with top industry benchmarks
-- Designed A/B experiments to validate model improvements and inform product decisions
-
-`Forecasting` `A/B Testing` `Python` `Data Science`
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MentaNew&theme=tokyonight" height="180" />
-<img src="https://streak-stats.demolab.com/?user=MentaNew&theme=tokyonight&hide_border=true&background=1a1b27&ring=8B5CF6&fire=7C3AED&currStreakLabel=A5B4FC" height="180" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MentaNew&theme=tokyonight" height="180" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MentaNew&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=8B5CF6&line=7C3AED&point=A5B4FC&area=true&area_color=4C1D95" width="100%" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MentaNew/MentaNew/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MentaNew/MentaNew/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/MentaNew/MentaNew/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header.svg" alt="El Mehdi El Kasmi. Applied AI, ML engineering, AI research." width="900">
 </picture>
 
-</div>
+**Now:** AI researcher at Inria, Paris · Applied mathematics & AI at **Mines Paris – PSL** × Master in Management at **HEC Paris** · Cornell Johnson exchange, Fall 2026
 
----
+[LinkedIn](https://www.linkedin.com/in/el-mehdi-el-kasmi-70840b291/) · [Email](mailto:elmehdi.elkass@gmail.com) · Open to Applied AI Engineering, Forward Deployed Engineering and ML Engineering roles, and an end-of-studies internship (6 months, 2027).
 
-## 🎯 Current Focus
+## About
+
+I build LLM systems meant for production (agents, gateways, guardrails) and measure them with real evals, backed by research on time series and anomaly detection.
+
+- **Applied AI:** agents with tool use and MCP, LLM routing and fallbacks, guardrails, human-in-the-loop review.
+- **LLM evals:** held-out sets, LLM judges, cost/quality trade-offs, confidence intervals.
+- **Research:** LLMs for time-series analysis (Inria); unsupervised image anomaly detection with Extreme Value Theory (Mines Paris); deep learning in PyTorch.
+- **Production:** FastAPI, Docker, PostgreSQL, Redis, OpenTelemetry.
+
+## Selected work
+
+### [RescueBase](https://github.com/MentaNew/nvidia_dell_hackathon): winner, Dell × NVIDIA BuilderBase hackathon (Cornell, 2026)
+
+<a href="https://mentanew.github.io/nvidia_dell_hackathon/"><img src="assets/rescuebase.png" alt="RescueBase demo: the external internet is offline and an aerial photo still becomes a draft event" width="520" align="right"></a>
+
+- Offline incident log for disaster response: drone imagery and radio audio become source-linked draft events, analysed entirely on a local Dell Pro Max with GB10.
+- My part: chose and tested the local models (Qwen3-VL for vision and reasoning, Whisper for radio, served by vLLM), configured to use 45% of the GB10's memory. Team of four.
+- **[Live demo](https://mentanew.github.io/nvidia_dell_hackathon/)** · [repo](https://github.com/MentaNew/nvidia_dell_hackathon)
+
+<br clear="right">
+
+### [Blinky](https://github.com/MentaNew/blinky-cleaner-agent): #113 of 4,094, HackerRank Orchestrate AI agent hackathon (2026)
+
+<a href="https://mentanew.github.io/blinky-cleaner-agent/"><img src="assets/blinky.png" alt="Blinky demo: a case the workflow claimed COMPLETE, rebuilt as an INCOMPLETE plan that matches the submitted answer" width="520" align="right"></a>
+
+- Agent that proves whether a customer's data is really deleted: it finds every copy across databases, logs, PDFs and screenshots, and writes the ordered plan to finish the deletion.
+- The model investigates, code verifies: 32/32 correct verdicts and 0 wrong steps on the public samples, about $0.33 for the full 518-case run. Solo.
+- **[Live demo](https://mentanew.github.io/blinky-cleaner-agent/)** · [repo](https://github.com/MentaNew/blinky-cleaner-agent)
+
+<br clear="right">
+
+### LLM Router
+
+<img src="assets/llm-router.png" alt="LLM Router architecture: API layer, cache, analyzer, policy and adapters, with an offline evaluation harness that tunes the policy" width="520" align="right">
+
+- OpenAI-compatible gateway that sends each request to the cheapest model that can handle it, with fallbacks, circuit breakers shared through Redis, an exact-match cache and per-request cost logging.
+- Routing policy learned from an offline eval (LLM judge, policy replay on cost against quality); every request traced with OpenTelemetry.
+
+<br clear="right">
+
+### [Countersign](https://github.com/MentaNew/Countersign): Build What's Next with PayPal and AI hackathon
+
+- Payment gateway for AI agents: the user signs a permission, and the agent can only pay through the gateway, which prices the cart from the merchant catalog and enforces deterministic spending rules before any payment.
+- Several agents can shop for the same person at once, each with its own key and limits; disputes go to a review desk. Solo.
+
+## Open source
+
+- [ruflo](https://github.com/ruvnet/ruflo): locking for the claims, tasks, agents and workflows JSON stores ([#4981](https://github.com/ruvnet/ruflo/pull/4981)); embeddings initialisation fix ([#4830](https://github.com/ruvnet/ruflo/pull/4830)). Merged.
+- Time-Series-User-Study (a private research repository): motif discovery. Merged.
+- [vibe-therapist](https://github.com/puddles-convo/vibe-therapist): serving the helper model on Modal with vLLM ([#79](https://github.com/puddles-convo/vibe-therapist/pull/79)), the overnight research loop and its evaluation ([#50](https://github.com/puddles-convo/vibe-therapist/pull/50), [#60](https://github.com/puddles-convo/vibe-therapist/pull/60), [#84](https://github.com/puddles-convo/vibe-therapist/pull/84)). Merged.
+- [pgmpy](https://github.com/pgmpy/pgmpy): General Social Survey dataset ([#3740](https://github.com/pgmpy/pgmpy/pull/3740)). In review.
+
+## Hackathons
+
+| | |
+|---|---|
+| Dell × NVIDIA BuilderBase, Cornell | **Winner** · [RescueBase](https://github.com/MentaNew/nvidia_dell_hackathon) |
+| HackerRank Orchestrate | **#113 of 4,094** · [Blinky](https://github.com/MentaNew/blinky-cleaner-agent) |
+| SF AI Research Hackathon | [Vibe Therapist](https://github.com/puddles-convo/vibe-therapist): a support helper that improves its own rules under a fixed safety gate |
+| Build What's Next with PayPal and AI | [Countersign](https://github.com/MentaNew/Countersign) |
+| Mistral × ClickHouse "Ahead of Time" | Maintenance-window scheduler: a Mistral agent plans, a critic checks every number in code |
+
+## Experience
+
+**AI Researcher, Inria** · May 2026 – present · Paris  
+Benchmarking LLMs on time-series tasks against established baselines, for sequential financial-style data; implementing state-of-the-art methods for anomaly detection, motif discovery and segmentation.
+
+**AI Researcher, Centre Statistique et Images (STIM), Mines Paris** · Mar – May 2026 · Paris  
+Unsupervised image anomaly detection from the latent representations of models trained on normal data, with Extreme Value Theory for detection thresholds.
+
+**Data Scientist, ChargeViz (EV and energy startup)** · Mar – May 2026 · Paris  
+End-to-end demand forecasting model with 80%+ long-term accuracy; A/B experiments to validate model changes.
+
+## Expertise
+
+| Domain | What | Evidence |
+|---|---|---|
+| LLM applications & agents | Tool calling, MCP, agent loops, guardrails | [RescueBase](https://github.com/MentaNew/nvidia_dell_hackathon), [Blinky](https://github.com/MentaNew/blinky-cleaner-agent), [Countersign](https://github.com/MentaNew/Countersign) |
+| LLM evaluation | Held-out sets, LLM judges, Wilson intervals | LLM Router, [Blinky](https://github.com/MentaNew/blinky-cleaner-agent), [Vibe Therapist](https://github.com/puddles-convo/vibe-therapist) |
+| LLM infrastructure | Routing, fallbacks, caching, tracing, serving with vLLM | LLM Router, [RescueBase](https://github.com/MentaNew/nvidia_dell_hackathon) |
+| Time series | Forecasting with conformal intervals, anomaly detection, motif discovery, LLM benchmarking | Inria, [EVSE forecasting](https://github.com/MentaNew/EVSE-Forecasting), Time-Series-User-Study |
+| Deep learning & vision | CNNs, LSTMs, encoder fine-tuning, latent-space anomaly detection | STIM, [Image captioning](https://github.com/MentaNew/Image-captioning) |
+| Statistics | Extreme Value Theory, A/B testing, confidence intervals | STIM, ChargeViz |
+
+## Stack
+
+**LLMs & agents:** OpenAI, Anthropic and Mistral APIs · MCP · LangGraph · vLLM · OpenRouter  
+**Backend & data:** Python · FastAPI · PostgreSQL · Redis · SQLite · DuckDB · ClickHouse  
+**ML:** PyTorch · scikit-learn · LightGBM · XGBoost  
+**Observability:** OpenTelemetry · Prometheus · Grafana · Langfuse · Phoenix  
+**Engineering:** uv · ruff · pytest · GitHub Actions · Docker Compose
+
+## Earlier projects
+
+- [NBA Intelligence Platform](https://github.com/MentaNew/basketball-perso): resumable scraper → PostgreSQL → XGBoost, clustering and LSTM models → Streamlit dashboard, over 47 seasons.
+- [EVSE session forecasting](https://github.com/MentaNew/EVSE-Forecasting): 100-day forecasts for 62K+ charging points with conformal intervals; LightGBM, DuckDB, S3.
+- [Fraud detection](https://github.com/MentaNew/Fraud-Detection): LightGBM tuned with Optuna and tracked in MLflow, served by FastAPI with SHAP explanations.
+- [Image captioning](https://github.com/MentaNew/Image-captioning): ResNet50 + LSTM on Flickr8k; fine-tuning the encoder tripled BLEU-4.
+
+## Current focus
 
 ```yaml
-learning:
-  - Generative models & modern deep learning architectures
-  - LLMs applied to time series analysis
-  - Extreme Value Theory for robust anomaly detection
-
-building:
-  - End-to-end ML systems — forecasting, fraud detection, anomaly detection
-  - Research benchmarks for sequential data
-
-exploring:
-  - Representation learning for unsupervised detection
-  - MLOps best practices for reproducible research
-
+learning: [CS285 deep RL, LLM training (CS336, QLoRA, vLLM), CMU 11-768 AI agents]
+building: [LLM Router, public-tender intelligence for SMEs, GSoC 2027 preparation]
 open_to:
-  - ML Engineering internships & roles
-  - AI Research collaborations
-  - Data Science projects
+  - Applied AI Engineering · Forward Deployed Engineering · ML Engineering
+  - End-of-studies internship (6 months, 2027)
 ```
 
----
-
-## 🤝 Connect
-
-<div align="center">
-
-<a href="mailto:elmehdi.elkass@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-elmehdi.elkass@gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1b27" />
-</a>
-<br/><br/>
-<a href="https://www.linkedin.com/in/el-mehdi-el-kasmi-70840b291/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b27" />
-</a>
-&nbsp;
-<a href="https://github.com/MentaNew">
-  <img src="https://img.shields.io/badge/GitHub-Follow-6D28D9?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b27" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-*"Understand the math deeply enough, and the model becomes an instrument — not a black box."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,17,24&height=120&section=footer" width="100%"/>
-
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MentaNew/MentaNew/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/MentaNew/MentaNew/output/github-contribution-grid-snake.svg" alt="Contribution graph, animated" width="100%">
+</picture>
